@@ -16,8 +16,7 @@
 
 
 ## Unused & Unnecessary Files
-
-
-
+* There is an empty folder "tmp" in the root directory.
+* There is an unused, nameless file in the root directory.
 
 
