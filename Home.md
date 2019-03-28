@@ -1,5 +1,6 @@
 ## Welcome to the Battleship wiki!
 
+
 ## List of Functional Issues
 
 ### 1. Cursor not working
@@ -70,4 +71,12 @@ This files includes a number of methods for drawing with mouse and the interacti
 ###  TODO, BUG or FIXME comments
 Burak checked and could not find any obvious TODO, BUG or FIXME comments in the code base.
 
-
+## Room for expansion
+### 1. Back Button
+The game is lacking a back button
+### 2. Sound
+The game could use sounds as a way to enhance user experience
+### 3. Improve Spelling 
+Check grammar, for example it mispells “You destroyed the Pattleship” instead of “You destroyed the Battleship”
+### 4. Have more characters to store name
+The game only accepts 3 characters to store the highscore instead of the full name. 
