@@ -79,7 +79,7 @@ This files includes a number of methods for drawing with mouse and the interacti
 * There is an unused, nameless file in the root directory.
 
 ###  TODO, BUG or FIXME comments
-Burak checked and could not find any obvious TODO, BUG or FIXME comments in the code base.
+Code base checked and no obvious TODO, BUG or FIXME comments in the code base was found.
 
 ## Room for expansion
 ### 1. Back Button
@@ -91,6 +91,5 @@ Check grammar, for example it mispells “You destroyed the Pattleship” instea
 ### 4. Have more characters to store name
 The game only accepts 3 characters to store the highscore instead of the full name. 
 
-## Tools to convert VB to C#
-### There are many effective ways to convert VB code to C# but the best one was this website I found. It is a very simple technique as you just have to copy and paste your VB code into the editor and then it will output the C# code. The website has been attached below.There are software solutions that can be used as well such as Instant C Sharp Setup
+There are many effective ways to convert VB code to C# but the best one was this website I found. It is a very simple technique as you just have to copy and paste your VB code into the editor and then it will output the C# code. The website has been attached below.There are software solutions that can be used as well such as Instant C Sharp Setup
 [http://converter.telerik.com/](http://converter.telerik.com/)
