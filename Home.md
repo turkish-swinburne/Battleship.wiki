@@ -78,7 +78,7 @@ This files includes a number of methods for drawing with mouse and the interacti
 * There is an empty folder "tmp" in the root directory.
 * There is an unused, nameless file in the root directory.
 
-###  TODO, BUG or FIXME comments
+##  TODO, BUG or FIXME comments
 Code base checked and no obvious TODO, BUG or FIXME comments was found.
 
 ## Room for expansion
