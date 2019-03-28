@@ -63,6 +63,16 @@ The menu controller handles the presentation of the game and user interactions w
 * UtilityFunctions.vb
 
 This files includes a number of methods for drawing with mouse and the interaction of it.
+## Coding Standards
+* All the classes, methods, and variable are named in PascalCase. 
+
+* The naming of classes are named with noun or noun phrases.
+
+* Comments summary are use to explain each of the functions and files to other people to view it.
+
+* Verticallly align all curly brackets in the codes.
+
+* Do not use "flags" suffixes in enum type names.
 
 ## Unused & Unnecessary Files
 * There is an empty folder "tmp" in the root directory.
