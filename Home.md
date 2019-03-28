@@ -3,24 +3,24 @@
 
 ## List of Functional Issues
 
-### 1. Cursor not working
+### * Cursor not working
 
 The cursor does not seem to be accurately deploying ships as per the needs of the user.
 
-### 2. Direction buttons not working
+### * Direction buttons not working
 The direction buttons do not work while selecting placement of ships
-### 3. Play Button Disappears
+### * Play Button Disappears
 The play button sometimes disappears
-### 4. Counts clicks where already attacked
+### * Counts clicks where already attacked
 The program sometimes counts the clicks where the user has already attacked and increments that into the “Shots”
-### 5. Grid system
+### * Grid system
 The program’s y-axis is not working. If you click on the 0,0 index, the program considers that as 0,9 for some reason. Stating 0 is X axis(correct) and 9 at Y axis(incorrect) when the user has clicked 0,0
-### 6.“AI Destroyed Enemy Submarine”
+### * “AI Destroyed Enemy Submarine”
 If AI wins, the message says “AI destroyed enemy ship” whereas it should say “AI destroyed your ship”
 Which gives a better impression.
-### 7. Grid has expanded beyond the graphical squares
+### * Grid has expanded beyond the graphical squares
 If you click outside the grid, you can still assign the ship coordinates.
-### 8. Ships disappear
+### * Ships disappear
 If a ship is disappeared while allocating it positions on the grid, the play button becomes invisible but it seems as if it is still clickable.
 
 ## List of Source Files ( with short description)
