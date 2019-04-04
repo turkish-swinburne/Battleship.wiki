@@ -1,5 +1,6 @@
-Date/Location: 04-April-2019, 15:30, lab A302
-Information Updates/Reminders
+# Meeting Agenda
+### Date/Location: 04-April-2019, 15:30, lab A302
+### Information Updates/Reminders
 =============================
 * Last week was about analysing the legacy code.
 * This week is about converting and documenting the code
@@ -13,14 +14,14 @@ week. Also track time on tasks this week with Toggl.
 * The Programming Help Desk ATC620 is *still* available to help us
 with programming for this unit.
 
-Decisions Needed
+### Decisions Needed
 ================
 1) Use same toggle 
 2) Create a new board on Trello 
 3) continue using previous Github repository
 4) Extend wiki page
 
-General Items
+### General Items
 =============
 * Code needs to be converted, and the converted code committed to
 the repository. (Note – repository must start with VB code.)
@@ -37,12 +38,13 @@ not been identified and documented. This will be needed for the
 up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
 
+# Meeting Minutes
 Date/Location: 04-04-2019, A(302)
 Attendees: Shaeel, Burak, Yeo
 Start Time: 3:53 pm
 End Time: 4:14 pm
 
-Decisions
+### Decisions
 =========
 * Create a new Trello Board and state this week's activities.
 * Reuse the Toggl page from last week to record the time taken for the whole project.
@@ -50,9 +52,7 @@ Decisions
 * Make sure the converted code is working appropriately and match the functionality with the legacy code.
 * Fix any missing code documentation.
 
-
-
-Actions
+### Actions
 =======
 * 04-04 Yeo will create a new Trello Board to record this weeks activites
 * 04-04 Burak will add the meeting minutes and agenda into the wiki the github wiki page.
