@@ -55,9 +55,9 @@ and note what they are.
 
 ### Actions
 =======
-* 04-04 Yeo will create a new Trello Board to record this weeks activites
-* 04-04 Burak will add the meeting minutes and agenda into the wiki the github wiki page.
-* 04-05 All the team members will make sure the converted code is working after adding the appropriate SwinGame files and build.
-* 04-05 Burak will check the converted code against the list of functionality and document the differences.
-* 04-05 All the team members will extend the wiki page for this week's modification and record the missing features and bugs.
-* 04-05 Shaeel will find and add any missing code documentation.
+* [done] 04-04 Yeo will create a new Trello Board to record this weeks activites
+* [done] 04-04 Burak will add the meeting minutes and agenda into the wiki the github wiki page.
+* 04-07 Yeo will make sure the converted code is working( after adding the appropriate SwinGame files and build._
+* 04-05 Burak&Shaeel will check the converted code against the list of functionality and document the differences.
+* 04-08 All the team members will extend the wiki page for this week's modification and record the missing features and bugs.
+* 04-08 Shaeel&Burak will find and add any missing code documentation.
