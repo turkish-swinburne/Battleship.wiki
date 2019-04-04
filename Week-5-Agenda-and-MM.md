@@ -37,6 +37,7 @@ result.
 not been identified and documented. This will be needed for the
 up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
+* (**Reminder**: in week 6, we need to clone the Github and run the game during Presentation)
 
 # Meeting Minutes
 ### Date/Location: 04-04-2019, A(302)
