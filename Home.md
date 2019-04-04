@@ -23,6 +23,15 @@ If you click outside the grid, you can still assign the ship coordinates.
 ### * Ships disappear
 If a ship is disappeared while allocating it positions on the grid, the play button becomes invisible but it seems as if it is still clickable.
 
+## List of Resources
+* Images
+* Fonts
+* Sounds
+* Panels
+* Bundles
+* Animation
+* highscore.txt : Store the result score locally.
+
 ## List of Source Files ( with short description)
 * DeploymentController.vb
 
