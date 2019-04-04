@@ -74,10 +74,11 @@ This files includes a number of methods for drawing with mouse and the interacti
 
 * Do not use "flags" suffixes in enum type names.
 
-## Unused & Unnecessary Files
+## Unused and/or Unnecessary Files
 * There is an empty folder "tmp" in the root directory.
 * There is an unused, nameless file in the root directory.
 * SwinGame.ico in Resources is not used.
+* splash.png and explotion.png in Resources are not used.  
 
 ##  TODO, BUG or FIXME comments
 Code base checked and no obvious TODO, BUG or FIXME comments was found.
