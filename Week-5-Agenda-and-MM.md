@@ -39,10 +39,10 @@ up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
 
 # Meeting Minutes
-Date/Location: 04-04-2019, A(302)
-Attendees: Shaeel, Burak, Yeo
-Start Time: 3:53 pm
-End Time: 4:14 pm
+### Date/Location: 04-04-2019, A(302)
+### Attendees: Shaeel, Burak, Yeo
+### Start Time: 3:53 pm
+### End Time: 4:14 pm
 
 ### Decisions
 =========
