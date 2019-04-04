@@ -23,7 +23,7 @@ If you click outside the grid, you can still assign the ship coordinates.
 ### * Ships disappear
 If a ship is disappeared while allocating it positions on the grid, the play button becomes invisible but it seems as if it is still clickable.
 
-## List of Resources
+## List of Resources [by Yeo]
 * Images
 * Fonts
 * Sounds
@@ -32,7 +32,7 @@ If a ship is disappeared while allocating it positions on the grid, the play but
 * Animation
 * highscore.txt : Store the result score locally.
 
-## List of Source Files ( with short description)
+## List of Source Files ( with short description) [by Yeo]
 * DeploymentController.vb
 
 This files allows the players to control the actions during the deployment phase. The player are able to randomize the deployment as keys are assigned in this file.
@@ -72,7 +72,8 @@ The menu controller handles the presentation of the game and user interactions w
 * UtilityFunctions.vb
 
 This files includes a number of methods for drawing with mouse and the interaction of it.
-## Coding Standards
+
+## Coding Standards [by Yeo]
 * All the classes, methods, and variable are named in PascalCase. 
 
 * The naming of classes are named with noun or noun phrases.
