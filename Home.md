@@ -77,6 +77,7 @@ This files includes a number of methods for drawing with mouse and the interacti
 ## Unused & Unnecessary Files
 * There is an empty folder "tmp" in the root directory.
 * There is an unused, nameless file in the root directory.
+* SwinGame.ico in Resources is not used.
 
 ##  TODO, BUG or FIXME comments
 Code base checked and no obvious TODO, BUG or FIXME comments was found.
