@@ -1,4 +1,4 @@
-Date/Location: 04-April-2019, 15:30, lab
+Date/Location: 04-April-2019, 15:30, lab A302
 Information Updates/Reminders
 =============================
 * Last week was about analysing the legacy code.
@@ -36,3 +36,27 @@ result.
 not been identified and documented. This will be needed for the
 up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
+
+Date/Location: 04-04-2019, A(302)
+Attendees: Shaeel, Burak, Yeo
+Start Time: 3:53 pm
+End Time: 4:14 pm
+
+Decisions
+=========
+* Create a new Trello Board and state this week's activities.
+* Reuse the Toggl page from last week to record the time taken for the whole project.
+* Extend the wiki page. Also add in the meeting minutes and agenda into the wiki page.
+* Make sure the converted code is working appropriately and match the functionality with the legacy code.
+* Fix any missing code documentation.
+
+
+
+Actions
+=======
+* 04-04 Yeo will create a new Trello Board to record this weeks activites
+* 04-04 Burak will add the meeting minutes and agenda into the wiki the github wiki page.
+* 04-05 All the team members will make sure the converted code is working after adding the appropriate SwinGame files and build.
+* 04-05 Burak will check the converted code against the list of functionality and document the differences.
+* 04-05 All the team members will extend the wiki page for this week's modification and record the missing features and bugs.
+* 04-05 Shaeel will find and add any missing code documentation.
