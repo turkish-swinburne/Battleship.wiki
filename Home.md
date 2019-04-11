@@ -4,6 +4,10 @@
 ## List of Functional Issues [by Burak and Saheel] 
 ### * To deploy a ship on a certain grid player needs to click 3 blocks above the said grid. [Burak]
 ### * Selecting a different difficulty level makes no difference to the game-play. [Burak]
+### * It is not possible to change the directions of the ship at the time of placement of the ships. [Shaeel]
+### * Play button sometimes disappears. [Shaeel]
+### * The program sometimes counts the clicks where the user has already attacked and increments that into the “Shots". [Shaeel]
+
 
 ### * Cursor not working
 
