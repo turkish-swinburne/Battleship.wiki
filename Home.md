@@ -1,7 +1,9 @@
-## Welcome to the Battleship wiki!
+# Welcome to the Battleship wiki!
 
 
-## List of Functional Issues
+## List of Functional Issues [by Burak and Saheel] 
+### * To deploy a ship on a certain grid player needs to click 3 blocks above the said grid. [Burak]
+### * Selecting a different difficulty level makes no difference to the game-play. [Burak]
 
 ### * Cursor not working
 
@@ -83,11 +85,6 @@ This files includes a number of methods for drawing with mouse and the interacti
 * Verticallly align all curly brackets in the codes.
 
 * Do not use "flags" suffixes in enum type names.
-
-## List of functional issues discovered [1,2 by Burak & Shaeel]
-1. To deploy a ship on a certain grid player needs to click 3 blocks above the said grid. (src/DeploymentController.vb)
-2. Selecting a different difficulty level makes no difference to the game-play.
-
 
 ## Unused and/or Unnecessary Files [by BB]
 * There is an empty folder "tmp" in the root directory.
