@@ -61,3 +61,32 @@ and note what they are.
 * 04-05 Burak&Shaeel will check the converted code against the list of functionality and document the differences.
 * 04-08 All the team members will extend the wiki page for this week's modification and record the missing features and bugs.
 * 04-08 Shaeel&Burak will find and add any missing code documentation.
+
+Meeting Minutes
+
+Date/Location: 20-04-2019, Block A Lab
+Attendees: Yeo, Shaeel
+Start Time: 16:14
+End Time: 16:46
+
+Decisions
+=========
+* We'll add new board on Trello.
+* We'll reuse GitHub repository.
+* Reusing Toggl to track time.
+* Extend current Wiki page.
+
+Actions
+=======
+* 20-04 Everyone will share ideas for extension.
+* 21-04 Fixed the bugs remaining from last week.
+* 21-04 Yeo will be created a new completed list, project backlog and sprint backlog in Trello for week6.
+* 21-04 Yeo will be updated the sprint backlog list.
+* 21-04 Yeo will be create and link the team slack.
+* 21-04 everyone should have a burndown graph.
+* 27-04 Shaeel will add an extension for stopping the music.
+* 27-04 Yeo will add exit button.
+* 27-04 Shaeel will add the wiki page from old repository to the new one.
+* 29-04 everyone will be adding new bugs and features to the project backlog as we discover them during this sprint.
+* 29-04 everyone will discuss on backlog tasks to be prioritised and their estimated time.
+* 27-04 everyone will participate in daily scrum meeting starts from 27-Apr.
