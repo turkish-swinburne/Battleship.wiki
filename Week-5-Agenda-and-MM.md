@@ -62,12 +62,12 @@ and note what they are.
 * 04-08 All the team members will extend the wiki page for this week's modification and record the missing features and bugs.
 * 04-08 Shaeel&Burak will find and add any missing code documentation.
 
-## Meeting Minutes
+# Meeting Minutes
 
-Date/Location: 20-04-2019, Block A Lab
-Attendees: Yeo, Shaeel
-Start Time: 16:14
-End Time: 16:46
+### Date/Location: 20-04-2019, Block A Lab
+### Attendees: Yeo, Shaeel
+### Start Time: 16:14
+### End Time: 16:46
 
 Decisions
 =========
@@ -92,9 +92,9 @@ Actions
 * 27-04 everyone will participate in daily scrum meeting starts from 27-Apr.
 
 
-## Meeting Agenda
-Date/Location: 11-Apr-2019 at 16:13 in A302
-Information Updates/Reminders
+# ## Meeting Agenda
+### Date/Location: 20-Apr-2019 at 16:13 in A302
+### Information Updates/Reminders
 =============================
 * Last week was about converting and documenting the code
 * This week we will use a sprint process over two weeks to fix
